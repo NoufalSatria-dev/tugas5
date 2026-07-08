@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nebula Notes — Interactive Frontend</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="nav">
+    <a class="brand" href="#home">
+      <span class="brand-mark">N</span>
+      <span>Nebula Notes</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#features">Fitur</a>
+      <a href="#archive">Archive</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Buka menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Interactive Frontend Experience</p>
+        <h1>Catatan digital yang terasa seperti menjelajah galaksi ide.</h1>
+        <p class="hero-desc">
+          Nebula Notes adalah landing page eksperimental dengan animasi halus,
+          kartu interaktif, mode fokus, dan desain visual futuristik yang cocok untuk project frontend modern.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#archive">Mulai Jelajah</a>
+          <button class="btn ghost" id="shuffleBtn">Acak Mood</button>
+        </div>
+        <div class="stats">
+          <div><strong>12+</strong><span>micro interaction</span></div>
+          <div><strong>0</strong><span>framework</span></div>
+          <div><strong>100%</strong><span>HTML CSS JS</span></div>
+        </div>
+      </div>
+
+      <div class="orbital-card reveal">
+        <div class="planet"></div>
+        <div class="orbit orbit-one"><span></span></div>
+        <div class="orbit orbit-two"><span></span></div>
+        <div class="orbit orbit-three"><span></span></div>
+        <div class="system-panel">
+          <p>System Status</p>
+          <h3 id="statusText">Creative Mode</h3>
+          <div class="signal">
+            <i></i><i></i><i></i><i></i><i></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro reveal">
+      <p class="section-label">Tentang Konsep</p>
+      <h2>Bukan sekadar landing page, tapi mini experience.</h2>
+      <p>
+        Website ini dibuat untuk menunjukkan kemampuan layout, animasi, interaksi JavaScript,
+        responsive design, dan detail UI tanpa menggunakan library tambahan.
+      </p>
+    </section>
+
+    <section class="section features" id="features">
+      <article class="feature-card reveal" data-tilt>
+        <span>01</span>
+        <h3>Magnetic Cards</h3>
+        <p>Kartu punya efek tilt saat mouse bergerak, membuat tampilan terasa hidup dan premium.</p>
+      </article>
+      <article class="feature-card reveal" data-tilt>
+        <span>02</span>
+        <h3>Focus Console</h3>
+        <p>Mode fokus membantu user membaca informasi penting dengan tampilan yang lebih tenang.</p>
+      </article>
+      <article class="feature-card reveal" data-tilt>
+        <span>03</span>
+        <h3>Dynamic Mood</h3>
+        <p>Tombol mood mengubah nuansa warna website secara acak supaya interaksinya tidak monoton.</p>
+      </article>
+    </section>
+
+    <section class="section archive" id="archive">
+      <div class="archive-head reveal">
+        <p class="section-label">Archive Board</p>
+        <h2>Pilih kartu ide dan lihat detailnya.</h2>
+      </div>
+
+      <div class="archive-layout">
+        <div class="idea-list reveal" id="ideaList"></div>
+        <aside class="detail-panel reveal" id="detailPanel">
+          <p class="panel-kicker">Selected Idea</p>
+          <h3>Pilih salah satu kartu</h3>
+          <p>Detail ide akan muncul di sini.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section focus-zone reveal">
+      <div>
+        <p class="section-label">Focus Mode</p>
+        <h2>Butuh tampilan lebih nyantai ga?</h2>
+        <p>Aktifkan mode fokus untuk mengurangi distraksi visual dan membuat website terasa lebih minimal.</p>
+      </div>
+      <button class="btn primary" id="focusBtn">Aktifkan Focus</button>
+    </section>
+
+    <section class="section contact reveal" id="contact">
+      <p class="section-label">Final Section</p>
+      <h2>MASUKKAN IDEMU BOY.</h2>
+      <form class="contact-form" id="contactForm">
+        <input type="text" id="nameInput" placeholder="Nama kamu" required>
+        <input type="text" id="dreamInput" placeholder="Ide website impian kamu" required>
+        <button class="btn primary" type="submit">Generate Note</button>
+      </form>
+      <p class="form-result" id="formResult"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built with pure HTML, CSS, and JavaScript — Nebula Notes © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
